@@ -1,0 +1,8 @@
+- Average 'moving mean' and 'moving variance' of batch_normal op
+  - https://github.com/PaddlePaddle/Paddle/pull/9459
+- Refine OCR CTC model.
+  - https://github.com/PaddlePaddle/models/pull/789
+- Write document for OCR CTC model[WIP]
+- Review:
+  - https://github.com/PaddlePaddle/Paddle/pull/9468
+  - https://github.com/PaddlePaddle/models/pull/774
